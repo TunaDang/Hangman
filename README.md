@@ -1,0 +1,1 @@
+Trexquant hangman challenge is to code an algorithm to play the game of hangman, where my algorithm should aim for the maximum accuracy on an out-of-training dataset.
